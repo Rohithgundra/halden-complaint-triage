@@ -1,0 +1,14 @@
+artifact_uri: file:///F:/repos/FDE_mini_project2/mlruns/138915744015079636/4cb0c748573444f19c4e8b794a3f0a01/artifacts
+end_time: 1796997068380
+entry_point_name: ''
+experiment_id: '138915744015079636'
+lifecycle_stage: active
+run_id: 4cb0c748573444f19c4e8b794a3f0a01
+run_name: B2_grouped_resplit_baseline_unweighted
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796997068343
+status: 3
+tags: []
+user_id: RohithReddy

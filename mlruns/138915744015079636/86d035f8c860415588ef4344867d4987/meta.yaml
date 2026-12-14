@@ -1,0 +1,14 @@
+artifact_uri: file:///F:/repos/FDE_mini_project2/mlruns/138915744015079636/86d035f8c860415588ef4344867d4987/artifacts
+end_time: 1796999178684
+entry_point_name: ''
+experiment_id: '138915744015079636'
+lifecycle_stage: active
+run_id: 86d035f8c860415588ef4344867d4987
+run_name: A2_guardrails
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796999178648
+status: 3
+tags: []
+user_id: RohithReddy

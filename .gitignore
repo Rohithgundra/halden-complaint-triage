@@ -1,0 +1,23 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+.venv/
+.venv*/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Raw course data pack CSVs (keep personal data/eval40.csv and scripts tracked)
+data/halden_sample.csv
+data/eval_pool.csv
+data/drift_window.csv
+
+# OS files
+.DS_Store
+Thumbs.db

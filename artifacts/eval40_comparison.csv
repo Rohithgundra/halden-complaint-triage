@@ -1,0 +1,3 @@
+router,eval40_accuracy,eval40_macro_f1,misroutes_per_1000,unparseable_count
+Classical (TF-IDF + LogReg),0.6,0.5724,400.0,0
+LLM (gemini/gemini-3.5-flash-lite),0.6,0.6069,400.0,0

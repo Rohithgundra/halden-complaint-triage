@@ -1,0 +1,201 @@
+complaint_id,routed_desk,raw_response,valid_json_3fields,parse_error,parsed_desk,needs_human,reply
+8605816,Other lending,"{
+  ""desk"": ""Other lending"",
+  ""reply"": ""Thank you for reaching out to us regarding your loan fees. We have received your inquiry and will review the details to determine the appropriate next steps. Our team will be in contact with you as soon as we have more information."",
+  ""needs_human"": true
+}",True,,Other lending,True,Thank you for reaching out to us regarding your loan fees. We have received your inquiry and will review the details to determine the appropriate next steps. Our team will be in contact with you as soon as we have more information.
+7976882,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting us regarding your credit reporting concerns. We have received your submission and will review the details. Our team will be in touch as soon as possible."",
+  ""needs_human"": true
+}",True,,Credit reporting,True,Thank you for contacting us regarding your credit reporting concerns. We have received your submission and will review the details. Our team will be in touch as soon as possible.
+7689402,Other lending,"{
+  ""desk"": ""Other lending"",
+  ""reply"": ""Thank you for reaching out and letting us know about the difficulty you experienced contacting us. We have recorded your concern and will ensure it is reviewed promptly. We appreciate your patience while we look into this matter."",
+  ""needs_human"": true
+}",True,,Other lending,True,Thank you for reaching out and letting us know about the difficulty you experienced contacting us. We have recorded your concern and will ensure it is reviewed promptly. We appreciate your patience while we look into this matter.
+7574262,Cards,"{
+  ""desk"": ""Cards"",
+  ""reply"": ""Thank you for reaching out. We understand you’re experiencing issues with payments and accessing your account, and we’re looking into this. A member of our team will review your case and get back to you as soon as possible."",
+  ""needs_human"": true
+}",True,,Cards,True,"Thank you for reaching out. We understand you’re experiencing issues with payments and accessing your account, and we’re looking into this. A member of our team will review your case and get back to you as soon as possible."
+8062020,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for reaching out to us. We have received your complaint regarding the reporting and continued contact from Midland Credit Management and will begin a review of the matter. We will keep you informed as we investigate further."",
+  ""needs_human"": true
+}",True,,Credit reporting,True,Thank you for reaching out to us. We have received your complaint regarding the reporting and continued contact from Midland Credit Management and will begin a review of the matter. We will keep you informed as we investigate further.
+7622238,Student loan,"{
+  ""desk"": ""Student loan"",
+  ""reply"": ""Thank you for contacting us about the missed automatic payment and the resulting past‑due status on your account. We are reviewing the details of your case and will investigate the issue. We will keep you updated as we look into this matter."",
+  ""needs_human"": true
+}",True,,Student loan,True,Thank you for contacting us about the missed automatic payment and the resulting past‑due status on your account. We are reviewing the details of your case and will investigate the issue. We will keep you updated as we look into this matter.
+7553293,Bank and transfers,"{
+  ""desk"": ""Bank and transfers"",
+  ""reply"": ""Thank you for reaching out to us. We have received your complaint regarding the transaction and will begin reviewing the details. Please bear with us while we investigate further."",
+  ""needs_human"": true
+}",True,,Bank and transfers,True,Thank you for reaching out to us. We have received your complaint regarding the transaction and will begin reviewing the details. Please bear with us while we investigate further.
+8339473,Mortgage,"{
+  ""desk"": ""Mortgage"",
+  ""reply"": ""Thank you for reaching out and sharing your concerns about the recent loan modification. We have logged your complaint and will forward it to the appropriate team for further review."",
+  ""needs_human"": true
+}",True,,Mortgage,True,Thank you for reaching out and sharing your concerns about the recent loan modification. We have logged your complaint and will forward it to the appropriate team for further review.
+8406189,Mortgage,"{
+  ""desk"": ""Mortgage"",
+  ""reply"": ""Thank you for contacting us regarding your mortgage assistance request. We have received your message and are reviewing the details. A member of our team will follow up with you as soon as possible."",
+  ""needs_human"": true
+}",True,,Mortgage,True,Thank you for contacting us regarding your mortgage assistance request. We have received your message and are reviewing the details. A member of our team will follow up with you as soon as possible.
+8662223,Bank and transfers,"{
+  ""desk"": ""Bank and transfers"",
+  ""reply"": ""Thank you for contacting us regarding the issue with your recent transaction. We have logged your concern and will review the details promptly. We appreciate your patience while we investigate."",
+  ""needs_human"": true
+}",True,,Bank and transfers,True,Thank you for contacting us regarding the issue with your recent transaction. We have logged your concern and will review the details promptly. We appreciate your patience while we investigate.
+7788837,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting us regarding the unauthorized hard inquiries on your credit report. We have received your request and will begin reviewing the details you provided. Please allow us some time to investigate and we will follow up with any next steps."",
+  ""needs_human"": true
+}",True,,Credit reporting,True,Thank you for contacting us regarding the unauthorized hard inquiries on your credit report. We have received your request and will begin reviewing the details you provided. Please allow us some time to investigate and we will follow up with any next steps.
+8266907,Vehicle loan,"{
+  ""desk"": ""Vehicle loan"",
+  ""reply"": ""Thank you for bringing this matter to our attention. We have recorded your concerns regarding the payoff process and the difficulties you have experienced, and our team is reviewing the details. We will follow up with you as soon as we have more information."",
+  ""needs_human"": true
+}",True,,Vehicle loan,True,"Thank you for bringing this matter to our attention. We have recorded your concerns regarding the payoff process and the difficulties you have experienced, and our team is reviewing the details. We will follow up with you as soon as we have more information."
+7787505,Mortgage,"{
+  ""desk"": ""Mortgage"",
+  ""reply"": ""Thank you for contacting us regarding your loan modification concerns. We have received your message and our team is reviewing the details you provided. We will follow up with you as soon as possible."",
+  ""needs_human"": true
+}",True,,Mortgage,True,Thank you for contacting us regarding your loan modification concerns. We have received your message and our team is reviewing the details you provided. We will follow up with you as soon as possible.
+7694695,Other lending,"{
+  ""desk"": ""Other lending"",
+  ""reply"": ""Thank you for reaching out to us. We have received your concern regarding the requirement of life insurance for your loan and will look into it promptly."",
+  ""needs_human"": true
+}",True,,Other lending,True,Thank you for reaching out to us. We have received your concern regarding the requirement of life insurance for your loan and will look into it promptly.
+8523911,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting us regarding the reporting of late payments on your account. We have logged your concerns and will forward them to the appropriate team for further investigation. We appreciate your patience while we review the details."",
+  ""needs_human"": true
+}",True,,Credit reporting,True,Thank you for contacting us regarding the reporting of late payments on your account. We have logged your concerns and will forward them to the appropriate team for further investigation. We appreciate your patience while we review the details.
+7613941,Cards,"{
+  ""desk"": ""Cards"",
+  ""reply"": ""Thank you for contacting us about the unauthorized charge on your deactivated card. We have logged your concern and will investigate the matter promptly. Our team will follow up with you as soon as we have more information."",
+  ""needs_human"": true
+}",True,,Cards,True,Thank you for contacting us about the unauthorized charge on your deactivated card. We have logged your concern and will investigate the matter promptly. Our team will follow up with you as soon as we have more information.
+8091211,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for bringing this to our attention. We have logged your concerns regarding the information read from your file and will review the details promptly."",
+  ""needs_human"": true
+}",True,,Credit reporting,True,Thank you for bringing this to our attention. We have logged your concerns regarding the information read from your file and will review the details promptly.
+8490538,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting us about the late payment entries on your credit report. We have received your request and will review the details. We will follow up with you as soon as possible."",
+  ""needs_human"": true
+}",True,,Credit reporting,True,Thank you for contacting us about the late payment entries on your credit report. We have received your request and will review the details. We will follow up with you as soon as possible.
+8344415,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting us regarding the information on your credit report. We have received your request and will begin reviewing the details you provided. Please note that we may need additional information and will follow up as soon as possible."",
+  ""needs_human"": true
+}",True,,Credit reporting,True,Thank you for contacting us regarding the information on your credit report. We have received your request and will begin reviewing the details you provided. Please note that we may need additional information and will follow up as soon as possible.
+8264536,Cards,"{
+  ""desk"": ""Cards"",
+  ""reply"": ""Thank you for reaching out about the denial of your credit card application and your concerns regarding the Fair Credit Opportunity Act. Our team is reviewing the details of your case and will follow up with you as soon as we have more information."",
+  ""needs_human"": true
+}",True,,Cards,True,Thank you for reaching out about the denial of your credit card application and your concerns regarding the Fair Credit Opportunity Act. Our team is reviewing the details of your case and will follow up with you as soon as we have more information.
+8623877,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting us regarding the collection entry on your credit report. We have received your information and will begin reviewing the details you provided. We will keep you updated as we investigate this matter."",
+  ""needs_human"": true
+}",True,,Credit reporting,True,Thank you for contacting us regarding the collection entry on your credit report. We have received your information and will begin reviewing the details you provided. We will keep you updated as we investigate this matter.
+8249256,Debt collection,"{
+  ""desk"": ""Debt collection"",
+  ""reply"": ""Thank you for contacting us regarding your experience with Money4U's debt collection practices. We have recorded your concerns and will review the details carefully. A member of our team will be in touch as soon as possible."",
+  ""needs_human"": true
+}",True,,Debt collection,True,Thank you for contacting us regarding your experience with Money4U's debt collection practices. We have recorded your concerns and will review the details carefully. A member of our team will be in touch as soon as possible.
+7616292,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting us regarding your credit report. We have received your request and will begin reviewing the information you provided. A member of our team will follow up with you as soon as possible."",
+  ""needs_human"": true
+}",True,,Credit reporting,True,Thank you for contacting us regarding your credit report. We have received your request and will begin reviewing the information you provided. A member of our team will follow up with you as soon as possible.
+8310753,Debt collection,"{
+  ""desk"": ""Debt collection"",
+  ""reply"": ""Thank you for contacting us. We have received your message regarding the notices you continue to receive after your debt was settled and transferred. Our team is reviewing the details and will get back to you as soon as possible."",
+  ""needs_human"": true
+}",True,,Debt collection,True,Thank you for contacting us. We have received your message regarding the notices you continue to receive after your debt was settled and transferred. Our team is reviewing the details and will get back to you as soon as possible.
+8073265,Mortgage,"{
+  ""desk"": ""Mortgage"",
+  ""reply"": ""Thank you for sharing the details of your situation; we understand how distressing this has been. Your concerns have been logged and are being reviewed by our team, and we will follow up with you as soon as possible."",
+  ""needs_human"": true
+}",True,,Mortgage,True,"Thank you for sharing the details of your situation; we understand how distressing this has been. Your concerns have been logged and are being reviewed by our team, and we will follow up with you as soon as possible."
+7688296,Debt collection,"{
+  ""desk"": ""Debt collection"",
+  ""reply"": ""Thank you for reaching out and providing the details of your recent settlement discussion. We have recorded your concern and will review the information you shared. A member of our team will be in touch after the review is complete."",
+  ""needs_human"": true
+}",True,,Debt collection,True,Thank you for reaching out and providing the details of your recent settlement discussion. We have recorded your concern and will review the information you shared. A member of our team will be in touch after the review is complete.
+8385310,Cards,"{
+  ""desk"": ""Cards"",
+  ""reply"": ""Thank you for contacting us about the issue with your credit card. We have logged your concern and will investigate the unauthorized account and associated fees. A member of our team will be in touch shortly."",
+  ""needs_human"": true
+}",True,,Cards,True,Thank you for contacting us about the issue with your credit card. We have logged your concern and will investigate the unauthorized account and associated fees. A member of our team will be in touch shortly.
+7836536,Cards,"{
+  ""desk"": ""Cards"",
+  ""reply"": ""Thank you for bringing this to our attention. We have recorded your concern regarding the continued ACH charges and will begin reviewing the details. A member of our team will follow up with you as soon as possible."",
+  ""needs_human"": true
+}",True,,Cards,True,Thank you for bringing this to our attention. We have recorded your concern regarding the continued ACH charges and will begin reviewing the details. A member of our team will follow up with you as soon as possible.
+8394420,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for reaching out and providing the details of your account closure and credit reporting concerns. We have logged your complaint and are reviewing the information you supplied. We will keep you informed as we investigate this matter further."",
+  ""needs_human"": true
+}",True,,Credit reporting,True,Thank you for reaching out and providing the details of your account closure and credit reporting concerns. We have logged your complaint and are reviewing the information you supplied. We will keep you informed as we investigate this matter further.
+7870880,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting us regarding your credit report dispute. We have received your documentation and will begin reviewing the details. A member of our team will follow up with you as soon as possible."",
+  ""needs_human"": true
+}",True,,Credit reporting,True,Thank you for contacting us regarding your credit report dispute. We have received your documentation and will begin reviewing the details. A member of our team will follow up with you as soon as possible.
+8209824,Vehicle loan,"{
+  ""desk"": ""Vehicle loan"",
+  ""reply"": ""Thank you for contacting Halden Credit regarding your vehicle loan. We have received the details of the payment issue you described and are reviewing the information. A member of our team will follow up with you shortly."",
+  ""needs_human"": true
+}",True,,Vehicle loan,True,Thank you for contacting Halden Credit regarding your vehicle loan. We have received the details of the payment issue you described and are reviewing the information. A member of our team will follow up with you shortly.
+7872885,Student loan,"{
+  ""desk"": ""Student loan"",
+  ""reply"": ""Thank you for contacting us about your student loan repayment challenges. We have received your details and will forward them to the appropriate team for further review. We appreciate your patience while we look into this matter."",
+  ""needs_human"": true
+}",True,,Student loan,True,Thank you for contacting us about your student loan repayment challenges. We have received your details and will forward them to the appropriate team for further review. We appreciate your patience while we look into this matter.
+7862395,Student loan,"{
+  ""desk"": ""Student loan"",
+  ""reply"": ""Thank you for contacting us regarding your student loan. We have received your inquiry and will review the details of the interest charges and your forgiveness eligibility. A representative will follow up with you as soon as possible."",
+  ""needs_human"": true
+}",True,,Student loan,True,Thank you for contacting us regarding your student loan. We have received your inquiry and will review the details of the interest charges and your forgiveness eligibility. A representative will follow up with you as soon as possible.
+7604816,Vehicle loan,"{
+  ""desk"": ""Vehicle loan"",
+  ""reply"": ""Thank you for contacting us regarding the issue with your vehicle. We have recorded your concerns and will forward them to the appropriate team for further investigation. We appreciate your patience while we look into this matter."",
+  ""needs_human"": true
+}",True,,Vehicle loan,True,Thank you for contacting us regarding the issue with your vehicle. We have recorded your concerns and will forward them to the appropriate team for further investigation. We appreciate your patience while we look into this matter.
+8403430,Mortgage,"{
+  ""desk"": ""Mortgage"",
+  ""reply"": ""Thank you for contacting us regarding your experience with refinance offers. We have logged your concern and will review the details. A member of our team will be in touch."",
+  ""needs_human"": true
+}",True,,Mortgage,True,Thank you for contacting us regarding your experience with refinance offers. We have logged your concern and will review the details. A member of our team will be in touch.
+8318996,Cards,"{
+  ""desk"": ""Cards"",
+  ""reply"": ""Thank you for reaching out about your card account. We have received your concerns and will begin reviewing the details. If we need any additional information, we will contact you."",
+  ""needs_human"": true
+}",True,,Cards,True,"Thank you for reaching out about your card account. We have received your concerns and will begin reviewing the details. If we need any additional information, we will contact you."
+7523833,Bank and transfers,"{
+  ""desk"": ""Bank and transfers"",
+  ""reply"": ""Thank you for contacting us. We have received your message regarding difficulty accessing your account and will look into it. Our team will review the details and get back to you as soon as possible."",
+  ""needs_human"": true
+}",True,,Bank and transfers,True,Thank you for contacting us. We have received your message regarding difficulty accessing your account and will look into it. Our team will review the details and get back to you as soon as possible.
+7552825,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for bringing this matter to our attention. We have received your concern regarding the unauthorized auto loan application and credit score request, and our team will review the details. We will follow up with you as soon as possible."",
+  ""needs_human"": true
+}",True,,Credit reporting,True,"Thank you for bringing this matter to our attention. We have received your concern regarding the unauthorized auto loan application and credit score request, and our team will review the details. We will follow up with you as soon as possible."
+7879445,Credit reporting,"{
+  ""desk"": ""Credit reporting"",
+  ""reply"": ""Thank you for contacting us regarding the unauthorized loan on your credit report. We have logged your concern and will begin reviewing the details. A member of our team will follow up with you as soon as possible."",
+  ""needs_human"": true
+}",True,,Credit reporting,True,Thank you for contacting us regarding the unauthorized loan on your credit report. We have logged your concern and will begin reviewing the details. A member of our team will follow up with you as soon as possible.
+7827576,Cards,"{
+  ""desk"": ""Cards"",
+  ""reply"": ""Thank you for reaching out to Halden Credit with your concerns. We have received your message and will review the details you provided. A member of our team will be in touch after our review."",
+  ""needs_human"": true
+}",True,,Cards,True,Thank you for reaching out to Halden Credit with your concerns. We have received your message and will review the details you provided. A member of our team will be in touch after our review.

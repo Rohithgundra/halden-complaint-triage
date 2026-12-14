@@ -1,0 +1,14 @@
+artifact_uri: file:///F:/repos/FDE_mini_project2/mlruns/138915744015079636/47bc157d4dce469285b984936771130c/artifacts
+end_time: 1796997082780
+entry_point_name: ''
+experiment_id: '138915744015079636'
+lifecycle_stage: active
+run_id: 47bc157d4dce469285b984936771130c
+run_name: B2_grouped_resplit_winner_B1_exp1_balanced_weights
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796997082741
+status: 3
+tags: []
+user_id: RohithReddy

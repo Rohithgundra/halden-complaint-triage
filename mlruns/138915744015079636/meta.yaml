@@ -1,0 +1,9 @@
+artifact_location: file:///F:/repos/FDE_mini_project2/mlruns/138915744015079636
+creation_time: 1796996978718
+effective_trace_archival_retention: null
+experiment_id: '138915744015079636'
+last_update_time: 1796996978718
+lifecycle_stage: active
+name: halden-triage
+trace_location: null
+workspace: default

@@ -1,0 +1,14 @@
+artifact_uri: file:///F:/repos/FDE_mini_project2/mlruns/138915744015079636/16d328cceb14459aa42b5d5377bdabc9/artifacts
+end_time: 1796996979275
+entry_point_name: ''
+experiment_id: '138915744015079636'
+lifecycle_stage: active
+run_id: 16d328cceb14459aa42b5d5377bdabc9
+run_name: C2_classical_tfidf_logreg_baseline
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796996979201
+status: 3
+tags: []
+user_id: RohithReddy

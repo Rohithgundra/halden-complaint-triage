@@ -1,0 +1,14 @@
+artifact_uri: file:///F:/repos/FDE_mini_project2/mlruns/138915744015079636/b81bc0366f57479ba23df52b1628d8d6/artifacts
+end_time: 1796999194337
+entry_point_name: ''
+experiment_id: '138915744015079636'
+lifecycle_stage: active
+run_id: b81bc0366f57479ba23df52b1628d8d6
+run_name: A3_drift_check
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796999194273
+status: 3
+tags: []
+user_id: RohithReddy

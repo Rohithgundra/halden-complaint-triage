@@ -1,0 +1,29 @@
+{
+  "total_rows": 20000,
+  "desk_counts": {
+    "Credit reporting": 12086,
+    "Debt collection": 2189,
+    "Bank and transfers": 1972,
+    "Cards": 1800,
+    "Mortgage": 664,
+    "Student loan": 617,
+    "Vehicle loan": 377,
+    "Other lending": 295
+  },
+  "desk_shares": {
+    "Credit reporting": 0.6043,
+    "Debt collection": 0.1094,
+    "Bank and transfers": 0.0986,
+    "Cards": 0.09,
+    "Mortgage": 0.0332,
+    "Student loan": 0.0308,
+    "Vehicle loan": 0.0188,
+    "Other lending": 0.0148
+  },
+  "majority_desk": "Credit reporting",
+  "majority_baseline_accuracy": 0.6043,
+  "narrative_length_median": 790.0,
+  "narrative_length_p99": 4826.019999999997,
+  "mask_token_xxxx_share": 0.8495,
+  "shared_first_60_chars_count": 5174
+}

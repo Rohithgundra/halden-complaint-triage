@@ -1,0 +1,3 @@
+window,rows,median_length,p99_length,xxxx_mask_share
+halden_sample,20000,790.0,4826.019999999997,0.8495
+drift_window,2000,965.0,4790.719999999999,0.819

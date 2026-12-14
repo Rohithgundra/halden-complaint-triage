@@ -1,0 +1,14 @@
+artifact_uri: file:///F:/repos/FDE_mini_project2/mlruns/138915744015079636/982e0a609535474ca4a6a244319bf590/artifacts
+end_time: 1796998700919
+entry_point_name: ''
+experiment_id: '138915744015079636'
+lifecycle_stage: active
+run_id: 982e0a609535474ca4a6a244319bf590
+run_name: B1_exp2_unigrams_only
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796998700854
+status: 3
+tags: []
+user_id: RohithReddy

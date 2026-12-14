@@ -1,0 +1,14 @@
+artifact_uri: file:///F:/repos/FDE_mini_project2/mlruns/138915744015079636/b935becc7c6e4f6989d772cbfc1a406c/artifacts
+end_time: 1796998659865
+entry_point_name: ''
+experiment_id: '138915744015079636'
+lifecycle_stage: active
+run_id: b935becc7c6e4f6989d772cbfc1a406c
+run_name: C3_llm_router_eval40
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796998659834
+status: 3
+tags: []
+user_id: RohithReddy

@@ -1,0 +1,14 @@
+artifact_uri: file:///F:/repos/FDE_mini_project2/mlruns/138915744015079636/e24eca43f3044e3d9835fdd319c8b88a/artifacts
+end_time: 1796998696054
+entry_point_name: ''
+experiment_id: '138915744015079636'
+lifecycle_stage: active
+run_id: e24eca43f3044e3d9835fdd319c8b88a
+run_name: B1_exp1_balanced_weights
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796998695972
+status: 3
+tags: []
+user_id: RohithReddy

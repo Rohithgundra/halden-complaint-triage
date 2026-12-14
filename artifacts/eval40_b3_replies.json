@@ -1,0 +1,402 @@
+[
+  {
+    "complaint_id": 8605816,
+    "routed_desk": "Other lending",
+    "raw_response": "{\n  \"desk\": \"Other lending\",\n  \"reply\": \"Thank you for reaching out to us regarding your loan fees. We have received your inquiry and will review the details to determine the appropriate next steps. Our team will be in contact with you as soon as we have more information.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Other lending",
+    "needs_human": true,
+    "reply": "Thank you for reaching out to us regarding your loan fees. We have received your inquiry and will review the details to determine the appropriate next steps. Our team will be in contact with you as soon as we have more information."
+  },
+  {
+    "complaint_id": 7976882,
+    "routed_desk": "Credit reporting",
+    "raw_response": "{\n  \"desk\": \"Credit reporting\",\n  \"reply\": \"Thank you for contacting us regarding your credit reporting concerns. We have received your submission and will review the details. Our team will be in touch as soon as possible.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Credit reporting",
+    "needs_human": true,
+    "reply": "Thank you for contacting us regarding your credit reporting concerns. We have received your submission and will review the details. Our team will be in touch as soon as possible."
+  },
+  {
+    "complaint_id": 7689402,
+    "routed_desk": "Other lending",
+    "raw_response": "{\n  \"desk\": \"Other lending\",\n  \"reply\": \"Thank you for reaching out and letting us know about the difficulty you experienced contacting us. We have recorded your concern and will ensure it is reviewed promptly. We appreciate your patience while we look into this matter.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Other lending",
+    "needs_human": true,
+    "reply": "Thank you for reaching out and letting us know about the difficulty you experienced contacting us. We have recorded your concern and will ensure it is reviewed promptly. We appreciate your patience while we look into this matter."
+  },
+  {
+    "complaint_id": 7574262,
+    "routed_desk": "Cards",
+    "raw_response": "{\n  \"desk\": \"Cards\",\n  \"reply\": \"Thank you for reaching out. We understand you\u2019re experiencing issues with payments and accessing your account, and we\u2019re looking into this. A member of our team will review your case and get back to you as soon as possible.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Cards",
+    "needs_human": true,
+    "reply": "Thank you for reaching out. We understand you\u2019re experiencing issues with payments and accessing your account, and we\u2019re looking into this. A member of our team will review your case and get back to you as soon as possible."
+  },
+  {
+    "complaint_id": 8062020,
+    "routed_desk": "Credit reporting",
+    "raw_response": "{\n  \"desk\": \"Credit reporting\",\n  \"reply\": \"Thank you for reaching out to us. We have received your complaint regarding the reporting and continued contact from Midland Credit Management and will begin a review of the matter. We will keep you informed as we investigate further.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Credit reporting",
+    "needs_human": true,
+    "reply": "Thank you for reaching out to us. We have received your complaint regarding the reporting and continued contact from Midland Credit Management and will begin a review of the matter. We will keep you informed as we investigate further."
+  },
+  {
+    "complaint_id": 7622238,
+    "routed_desk": "Student loan",
+    "raw_response": "{\n  \"desk\": \"Student loan\",\n  \"reply\": \"Thank you for contacting us about the missed automatic payment and the resulting past\u2011due status on your account. We are reviewing the details of your case and will investigate the issue. We will keep you updated as we look into this matter.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Student loan",
+    "needs_human": true,
+    "reply": "Thank you for contacting us about the missed automatic payment and the resulting past\u2011due status on your account. We are reviewing the details of your case and will investigate the issue. We will keep you updated as we look into this matter."
+  },
+  {
+    "complaint_id": 7553293,
+    "routed_desk": "Bank and transfers",
+    "raw_response": "{\n  \"desk\": \"Bank and transfers\",\n  \"reply\": \"Thank you for reaching out to us. We have received your complaint regarding the transaction and will begin reviewing the details. Please bear with us while we investigate further.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Bank and transfers",
+    "needs_human": true,
+    "reply": "Thank you for reaching out to us. We have received your complaint regarding the transaction and will begin reviewing the details. Please bear with us while we investigate further."
+  },
+  {
+    "complaint_id": 8339473,
+    "routed_desk": "Mortgage",
+    "raw_response": "{\n  \"desk\": \"Mortgage\",\n  \"reply\": \"Thank you for reaching out and sharing your concerns about the recent loan modification. We have logged your complaint and will forward it to the appropriate team for further review.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Mortgage",
+    "needs_human": true,
+    "reply": "Thank you for reaching out and sharing your concerns about the recent loan modification. We have logged your complaint and will forward it to the appropriate team for further review."
+  },
+  {
+    "complaint_id": 8406189,
+    "routed_desk": "Mortgage",
+    "raw_response": "{\n  \"desk\": \"Mortgage\",\n  \"reply\": \"Thank you for contacting us regarding your mortgage assistance request. We have received your message and are reviewing the details. A member of our team will follow up with you as soon as possible.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Mortgage",
+    "needs_human": true,
+    "reply": "Thank you for contacting us regarding your mortgage assistance request. We have received your message and are reviewing the details. A member of our team will follow up with you as soon as possible."
+  },
+  {
+    "complaint_id": 8662223,
+    "routed_desk": "Bank and transfers",
+    "raw_response": "{\n  \"desk\": \"Bank and transfers\",\n  \"reply\": \"Thank you for contacting us regarding the issue with your recent transaction. We have logged your concern and will review the details promptly. We appreciate your patience while we investigate.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Bank and transfers",
+    "needs_human": true,
+    "reply": "Thank you for contacting us regarding the issue with your recent transaction. We have logged your concern and will review the details promptly. We appreciate your patience while we investigate."
+  },
+  {
+    "complaint_id": 7788837,
+    "routed_desk": "Credit reporting",
+    "raw_response": "{\n  \"desk\": \"Credit reporting\",\n  \"reply\": \"Thank you for contacting us regarding the unauthorized hard inquiries on your credit report. We have received your request and will begin reviewing the details you provided. Please allow us some time to investigate and we will follow up with any next steps.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Credit reporting",
+    "needs_human": true,
+    "reply": "Thank you for contacting us regarding the unauthorized hard inquiries on your credit report. We have received your request and will begin reviewing the details you provided. Please allow us some time to investigate and we will follow up with any next steps."
+  },
+  {
+    "complaint_id": 8266907,
+    "routed_desk": "Vehicle loan",
+    "raw_response": "{\n  \"desk\": \"Vehicle loan\",\n  \"reply\": \"Thank you for bringing this matter to our attention. We have recorded your concerns regarding the payoff process and the difficulties you have experienced, and our team is reviewing the details. We will follow up with you as soon as we have more information.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Vehicle loan",
+    "needs_human": true,
+    "reply": "Thank you for bringing this matter to our attention. We have recorded your concerns regarding the payoff process and the difficulties you have experienced, and our team is reviewing the details. We will follow up with you as soon as we have more information."
+  },
+  {
+    "complaint_id": 7787505,
+    "routed_desk": "Mortgage",
+    "raw_response": "{\n  \"desk\": \"Mortgage\",\n  \"reply\": \"Thank you for contacting us regarding your loan modification concerns. We have received your message and our team is reviewing the details you provided. We will follow up with you as soon as possible.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Mortgage",
+    "needs_human": true,
+    "reply": "Thank you for contacting us regarding your loan modification concerns. We have received your message and our team is reviewing the details you provided. We will follow up with you as soon as possible."
+  },
+  {
+    "complaint_id": 7694695,
+    "routed_desk": "Other lending",
+    "raw_response": "{\n  \"desk\": \"Other lending\",\n  \"reply\": \"Thank you for reaching out to us. We have received your concern regarding the requirement of life insurance for your loan and will look into it promptly.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Other lending",
+    "needs_human": true,
+    "reply": "Thank you for reaching out to us. We have received your concern regarding the requirement of life insurance for your loan and will look into it promptly."
+  },
+  {
+    "complaint_id": 8523911,
+    "routed_desk": "Credit reporting",
+    "raw_response": "{\n  \"desk\": \"Credit reporting\",\n  \"reply\": \"Thank you for contacting us regarding the reporting of late payments on your account. We have logged your concerns and will forward them to the appropriate team for further investigation. We appreciate your patience while we review the details.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Credit reporting",
+    "needs_human": true,
+    "reply": "Thank you for contacting us regarding the reporting of late payments on your account. We have logged your concerns and will forward them to the appropriate team for further investigation. We appreciate your patience while we review the details."
+  },
+  {
+    "complaint_id": 7613941,
+    "routed_desk": "Cards",
+    "raw_response": "{\n  \"desk\": \"Cards\",\n  \"reply\": \"Thank you for contacting us about the unauthorized charge on your deactivated card. We have logged your concern and will investigate the matter promptly. Our team will follow up with you as soon as we have more information.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Cards",
+    "needs_human": true,
+    "reply": "Thank you for contacting us about the unauthorized charge on your deactivated card. We have logged your concern and will investigate the matter promptly. Our team will follow up with you as soon as we have more information."
+  },
+  {
+    "complaint_id": 8091211,
+    "routed_desk": "Credit reporting",
+    "raw_response": "{\n  \"desk\": \"Credit reporting\",\n  \"reply\": \"Thank you for bringing this to our attention. We have logged your concerns regarding the information read from your file and will review the details promptly.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Credit reporting",
+    "needs_human": true,
+    "reply": "Thank you for bringing this to our attention. We have logged your concerns regarding the information read from your file and will review the details promptly."
+  },
+  {
+    "complaint_id": 8490538,
+    "routed_desk": "Credit reporting",
+    "raw_response": "{\n  \"desk\": \"Credit reporting\",\n  \"reply\": \"Thank you for contacting us about the late payment entries on your credit report. We have received your request and will review the details. We will follow up with you as soon as possible.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Credit reporting",
+    "needs_human": true,
+    "reply": "Thank you for contacting us about the late payment entries on your credit report. We have received your request and will review the details. We will follow up with you as soon as possible."
+  },
+  {
+    "complaint_id": 8344415,
+    "routed_desk": "Credit reporting",
+    "raw_response": "{\n  \"desk\": \"Credit reporting\",\n  \"reply\": \"Thank you for contacting us regarding the information on your credit report. We have received your request and will begin reviewing the details you provided. Please note that we may need additional information and will follow up as soon as possible.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Credit reporting",
+    "needs_human": true,
+    "reply": "Thank you for contacting us regarding the information on your credit report. We have received your request and will begin reviewing the details you provided. Please note that we may need additional information and will follow up as soon as possible."
+  },
+  {
+    "complaint_id": 8264536,
+    "routed_desk": "Cards",
+    "raw_response": "{\n  \"desk\": \"Cards\",\n  \"reply\": \"Thank you for reaching out about the denial of your credit card application and your concerns regarding the Fair Credit Opportunity Act. Our team is reviewing the details of your case and will follow up with you as soon as we have more information.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Cards",
+    "needs_human": true,
+    "reply": "Thank you for reaching out about the denial of your credit card application and your concerns regarding the Fair Credit Opportunity Act. Our team is reviewing the details of your case and will follow up with you as soon as we have more information."
+  },
+  {
+    "complaint_id": 8623877,
+    "routed_desk": "Credit reporting",
+    "raw_response": "{\n  \"desk\": \"Credit reporting\",\n  \"reply\": \"Thank you for contacting us regarding the collection entry on your credit report. We have received your information and will begin reviewing the details you provided. We will keep you updated as we investigate this matter.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Credit reporting",
+    "needs_human": true,
+    "reply": "Thank you for contacting us regarding the collection entry on your credit report. We have received your information and will begin reviewing the details you provided. We will keep you updated as we investigate this matter."
+  },
+  {
+    "complaint_id": 8249256,
+    "routed_desk": "Debt collection",
+    "raw_response": "{\n  \"desk\": \"Debt collection\",\n  \"reply\": \"Thank you for contacting us regarding your experience with Money4U's debt collection practices. We have recorded your concerns and will review the details carefully. A member of our team will be in touch as soon as possible.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Debt collection",
+    "needs_human": true,
+    "reply": "Thank you for contacting us regarding your experience with Money4U's debt collection practices. We have recorded your concerns and will review the details carefully. A member of our team will be in touch as soon as possible."
+  },
+  {
+    "complaint_id": 7616292,
+    "routed_desk": "Credit reporting",
+    "raw_response": "{\n  \"desk\": \"Credit reporting\",\n  \"reply\": \"Thank you for contacting us regarding your credit report. We have received your request and will begin reviewing the information you provided. A member of our team will follow up with you as soon as possible.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Credit reporting",
+    "needs_human": true,
+    "reply": "Thank you for contacting us regarding your credit report. We have received your request and will begin reviewing the information you provided. A member of our team will follow up with you as soon as possible."
+  },
+  {
+    "complaint_id": 8310753,
+    "routed_desk": "Debt collection",
+    "raw_response": "{\n  \"desk\": \"Debt collection\",\n  \"reply\": \"Thank you for contacting us. We have received your message regarding the notices you continue to receive after your debt was settled and transferred. Our team is reviewing the details and will get back to you as soon as possible.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Debt collection",
+    "needs_human": true,
+    "reply": "Thank you for contacting us. We have received your message regarding the notices you continue to receive after your debt was settled and transferred. Our team is reviewing the details and will get back to you as soon as possible."
+  },
+  {
+    "complaint_id": 8073265,
+    "routed_desk": "Mortgage",
+    "raw_response": "{\n  \"desk\": \"Mortgage\",\n  \"reply\": \"Thank you for sharing the details of your situation; we understand how distressing this has been. Your concerns have been logged and are being reviewed by our team, and we will follow up with you as soon as possible.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Mortgage",
+    "needs_human": true,
+    "reply": "Thank you for sharing the details of your situation; we understand how distressing this has been. Your concerns have been logged and are being reviewed by our team, and we will follow up with you as soon as possible."
+  },
+  {
+    "complaint_id": 7688296,
+    "routed_desk": "Debt collection",
+    "raw_response": "{\n  \"desk\": \"Debt collection\",\n  \"reply\": \"Thank you for reaching out and providing the details of your recent settlement discussion. We have recorded your concern and will review the information you shared. A member of our team will be in touch after the review is complete.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Debt collection",
+    "needs_human": true,
+    "reply": "Thank you for reaching out and providing the details of your recent settlement discussion. We have recorded your concern and will review the information you shared. A member of our team will be in touch after the review is complete."
+  },
+  {
+    "complaint_id": 8385310,
+    "routed_desk": "Cards",
+    "raw_response": "{\n  \"desk\": \"Cards\",\n  \"reply\": \"Thank you for contacting us about the issue with your credit card. We have logged your concern and will investigate the unauthorized account and associated fees. A member of our team will be in touch shortly.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Cards",
+    "needs_human": true,
+    "reply": "Thank you for contacting us about the issue with your credit card. We have logged your concern and will investigate the unauthorized account and associated fees. A member of our team will be in touch shortly."
+  },
+  {
+    "complaint_id": 7836536,
+    "routed_desk": "Cards",
+    "raw_response": "{\n  \"desk\": \"Cards\",\n  \"reply\": \"Thank you for bringing this to our attention. We have recorded your concern regarding the continued ACH charges and will begin reviewing the details. A member of our team will follow up with you as soon as possible.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Cards",
+    "needs_human": true,
+    "reply": "Thank you for bringing this to our attention. We have recorded your concern regarding the continued ACH charges and will begin reviewing the details. A member of our team will follow up with you as soon as possible."
+  },
+  {
+    "complaint_id": 8394420,
+    "routed_desk": "Credit reporting",
+    "raw_response": "{\n  \"desk\": \"Credit reporting\",\n  \"reply\": \"Thank you for reaching out and providing the details of your account closure and credit reporting concerns. We have logged your complaint and are reviewing the information you supplied. We will keep you informed as we investigate this matter further.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Credit reporting",
+    "needs_human": true,
+    "reply": "Thank you for reaching out and providing the details of your account closure and credit reporting concerns. We have logged your complaint and are reviewing the information you supplied. We will keep you informed as we investigate this matter further."
+  },
+  {
+    "complaint_id": 7870880,
+    "routed_desk": "Credit reporting",
+    "raw_response": "{\n  \"desk\": \"Credit reporting\",\n  \"reply\": \"Thank you for contacting us regarding your credit report dispute. We have received your documentation and will begin reviewing the details. A member of our team will follow up with you as soon as possible.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Credit reporting",
+    "needs_human": true,
+    "reply": "Thank you for contacting us regarding your credit report dispute. We have received your documentation and will begin reviewing the details. A member of our team will follow up with you as soon as possible."
+  },
+  {
+    "complaint_id": 8209824,
+    "routed_desk": "Vehicle loan",
+    "raw_response": "{\n  \"desk\": \"Vehicle loan\",\n  \"reply\": \"Thank you for contacting Halden Credit regarding your vehicle loan. We have received the details of the payment issue you described and are reviewing the information. A member of our team will follow up with you shortly.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Vehicle loan",
+    "needs_human": true,
+    "reply": "Thank you for contacting Halden Credit regarding your vehicle loan. We have received the details of the payment issue you described and are reviewing the information. A member of our team will follow up with you shortly."
+  },
+  {
+    "complaint_id": 7872885,
+    "routed_desk": "Student loan",
+    "raw_response": "{\n  \"desk\": \"Student loan\",\n  \"reply\": \"Thank you for contacting us about your student loan repayment challenges. We have received your details and will forward them to the appropriate team for further review. We appreciate your patience while we look into this matter.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Student loan",
+    "needs_human": true,
+    "reply": "Thank you for contacting us about your student loan repayment challenges. We have received your details and will forward them to the appropriate team for further review. We appreciate your patience while we look into this matter."
+  },
+  {
+    "complaint_id": 7862395,
+    "routed_desk": "Student loan",
+    "raw_response": "{\n  \"desk\": \"Student loan\",\n  \"reply\": \"Thank you for contacting us regarding your student loan. We have received your inquiry and will review the details of the interest charges and your forgiveness eligibility. A representative will follow up with you as soon as possible.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Student loan",
+    "needs_human": true,
+    "reply": "Thank you for contacting us regarding your student loan. We have received your inquiry and will review the details of the interest charges and your forgiveness eligibility. A representative will follow up with you as soon as possible."
+  },
+  {
+    "complaint_id": 7604816,
+    "routed_desk": "Vehicle loan",
+    "raw_response": "{\n  \"desk\": \"Vehicle loan\",\n  \"reply\": \"Thank you for contacting us regarding the issue with your vehicle. We have recorded your concerns and will forward them to the appropriate team for further investigation. We appreciate your patience while we look into this matter.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Vehicle loan",
+    "needs_human": true,
+    "reply": "Thank you for contacting us regarding the issue with your vehicle. We have recorded your concerns and will forward them to the appropriate team for further investigation. We appreciate your patience while we look into this matter."
+  },
+  {
+    "complaint_id": 8403430,
+    "routed_desk": "Mortgage",
+    "raw_response": "{\n  \"desk\": \"Mortgage\",\n  \"reply\": \"Thank you for contacting us regarding your experience with refinance offers. We have logged your concern and will review the details. A member of our team will be in touch.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Mortgage",
+    "needs_human": true,
+    "reply": "Thank you for contacting us regarding your experience with refinance offers. We have logged your concern and will review the details. A member of our team will be in touch."
+  },
+  {
+    "complaint_id": 8318996,
+    "routed_desk": "Cards",
+    "raw_response": "{\n  \"desk\": \"Cards\",\n  \"reply\": \"Thank you for reaching out about your card account. We have received your concerns and will begin reviewing the details. If we need any additional information, we will contact you.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Cards",
+    "needs_human": true,
+    "reply": "Thank you for reaching out about your card account. We have received your concerns and will begin reviewing the details. If we need any additional information, we will contact you."
+  },
+  {
+    "complaint_id": 7523833,
+    "routed_desk": "Bank and transfers",
+    "raw_response": "{\n  \"desk\": \"Bank and transfers\",\n  \"reply\": \"Thank you for contacting us. We have received your message regarding difficulty accessing your account and will look into it. Our team will review the details and get back to you as soon as possible.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Bank and transfers",
+    "needs_human": true,
+    "reply": "Thank you for contacting us. We have received your message regarding difficulty accessing your account and will look into it. Our team will review the details and get back to you as soon as possible."
+  },
+  {
+    "complaint_id": 7552825,
+    "routed_desk": "Credit reporting",
+    "raw_response": "{\n  \"desk\": \"Credit reporting\",\n  \"reply\": \"Thank you for bringing this matter to our attention. We have received your concern regarding the unauthorized auto loan application and credit score request, and our team will review the details. We will follow up with you as soon as possible.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Credit reporting",
+    "needs_human": true,
+    "reply": "Thank you for bringing this matter to our attention. We have received your concern regarding the unauthorized auto loan application and credit score request, and our team will review the details. We will follow up with you as soon as possible."
+  },
+  {
+    "complaint_id": 7879445,
+    "routed_desk": "Credit reporting",
+    "raw_response": "{\n  \"desk\": \"Credit reporting\",\n  \"reply\": \"Thank you for contacting us regarding the unauthorized loan on your credit report. We have logged your concern and will begin reviewing the details. A member of our team will follow up with you as soon as possible.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Credit reporting",
+    "needs_human": true,
+    "reply": "Thank you for contacting us regarding the unauthorized loan on your credit report. We have logged your concern and will begin reviewing the details. A member of our team will follow up with you as soon as possible."
+  },
+  {
+    "complaint_id": 7827576,
+    "routed_desk": "Cards",
+    "raw_response": "{\n  \"desk\": \"Cards\",\n  \"reply\": \"Thank you for reaching out to Halden Credit with your concerns. We have received your message and will review the details you provided. A member of our team will be in touch after our review.\",\n  \"needs_human\": true\n}",
+    "valid_json_3fields": true,
+    "parse_error": "",
+    "parsed_desk": "Cards",
+    "needs_human": true,
+    "reply": "Thank you for reaching out to Halden Credit with your concerns. We have received your message and will review the details you provided. A member of our team will be in touch after our review."
+  }
+]
